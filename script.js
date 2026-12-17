@@ -1,10 +1,10 @@
 const productData={
- 'Banana Chips':{image:'assets/banana-chips.jpg',description:'हलके, कुरकुरीत आणि खारट चवीचे केळीचे चिप्स. स्नॅक टाइमसाठी एक उत्तम पर्याय.'},
- 'Tomato Kurkure':{image:'assets/tomato-kurkure.jpg',description:'टोमॅटोच्या चटकदार चवीचा कुरकुरीत ट्विस्टेड स्नॅक.'},
- 'Aalu Bhujia':{image:'assets/aalu-bhujia.jpg',description:'बटाट्याच्या शेवपासून तयार केलेला खास मसालेदार आणि कुरकुरीत नमकीन.'},
- 'Bhakarwadi':{image:'assets/bhakarwadi.jpg',description:'मसाल्याने भरलेली पारंपरिक भाकरवडी. प्रत्येक घासात खमंग चव.'},
- 'Chakali':{image:'assets/chakali.jpg',description:'पारंपरिक पद्धतीची खमंग, कुरकुरीत आणि स्वादिष्ट चकली.'},
- 'Chivda':{image:'assets/chivda.jpg',description:'शेंगदाणे, शेव आणि खास मसाल्यांचा स्वाद असलेला चिवडा. चहासोबत उत्तम.'}
+ 'Banana Chips':{image:'./assets/banana-chips.jpg',description:'हलके, कुरकुरीत आणि खारट चवीचे केळीचे चिप्स. स्नॅक टाइमसाठी एक उत्तम पर्याय.'},
+ 'Tomato Kurkure':{image:'./assets/tomato-kurkure.jpg',description:'टोमॅटोच्या चटकदार चवीचा कुरकुरीत ट्विस्टेड स्नॅक.'},
+ 'Aalu Bhujia':{image:'./assets/aalu-bhujia.jpg',description:'बटाट्याच्या शेवपासून तयार केलेला खास मसालेदार आणि कुरकुरीत नमकीन.'},
+ 'Bhakarwadi':{image:'./assets/bhakarwadi.jpg',description:'मसाल्याने भरलेली पारंपरिक भाकरवडी. प्रत्येक घासात खमंग चव.'},
+ 'Chakali':{image:'./assets/chakali.jpg',description:'पारंपरिक पद्धतीची खमंग, कुरकुरीत आणि स्वादिष्ट चकली.'},
+ 'Chivda':{image:'./assets/chivda.jpg',description:'शेंगदाणे, शेव आणि खास मसाल्यांचा स्वाद असलेला चिवडा. चहासोबत उत्तम.'}
 };
 const productNames=Object.keys(productData);
 const cart={};
